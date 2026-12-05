@@ -1,0 +1,21 @@
+﻿title: Tiền xử lý dữ liệu - Phân tích thống kê & Thiết kế Pipeline
+author: Sinh viên - Bộ môn Khoa học máy tính
+logo: ""
+
+execute:
+  execute_notebooks: cache
+  allow_errors: false
+  timeout: 600
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
+
+sphinx:
+  config:
+    html_theme_options:
+      repository_url: https://github.com/<USERNAME>/<REPO_NAME>
+      use_repository_button: true
+      use_issues_button: true

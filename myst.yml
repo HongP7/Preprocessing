@@ -1,0 +1,19 @@
+version: 1
+project:
+  title: Tiền xử lý dữ liệu - Phân tích thống kê & Thiết kế Pipeline
+  root: book/index.md
+  toc:
+    - file: book/01_EDA_tabular.ipynb
+    - file: book/02_preprocessing_tabular.ipynb
+    - file: book/03_EDA_text.ipynb
+    - file: book/04_preprocessing_text.ipynb
+    - file: book/05_report_synthesis.md
+site:
+  template: book-theme
+  title: Tiền xử lý dữ liệu
+sphinx:
+  config:
+    html_theme_options:
+      repository_url: https://github.com/HongP7/Preprocessing
+      use_repository_button: true
+      use_issues_button: true
