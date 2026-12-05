@@ -1,8 +1,8 @@
 version: 1
 project:
   title: Tiền xử lý dữ liệu - Phân tích thống kê & Thiết kế Pipeline
-  root: book/index.md
   toc:
+    - file: book/index.md
     - file: book/01_EDA_tabular.ipynb
     - file: book/02_preprocessing_tabular.ipynb
     - file: book/03_EDA_text.ipynb

@@ -1,5 +1,5 @@
 ﻿title: Tiền xử lý dữ liệu - Phân tích thống kê & Thiết kế Pipeline
-author: Sinh viên - Bộ môn Khoa học máy tính
+author: Nguyễn Hồng Phúc (MSSV: 22127333)
 logo: ""
 
 execute:
@@ -16,6 +16,6 @@ parse:
 sphinx:
   config:
     html_theme_options:
-      repository_url: https://github.com/<USERNAME>/<REPO_NAME>
+      repository_url: https://github.com/HongP7/Preprocessing
       use_repository_button: true
       use_issues_button: true

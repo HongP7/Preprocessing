@@ -71,16 +71,10 @@ def load_text_from_hf(
 
 
 if __name__ == "__main__":
-    candidates = find_hf_datasets("census income", limit=8)
-    print("Candidates:", candidates)
-    loaded_tab = None
-    for cand in candidates:
-        try:
-            df_try = load_tabular_from_hf(cand, split="train", cache_name="tabular_raw.csv")
-            loaded_tab = (cand, df_try)
-            break
-        except Exception as e:
-            print(f"Skip {cand}: {e}")
-
+    df_tab = load_tabular_from_hf(
+        "scikit-learn/adult-census-income",
+        split="train",
+        cache_name="tabular_raw.csv",
+    )
     df_txt = load_text_from_hf("fancyzhx/ag_news", split="train", cache_name="ag_news_train.csv")
-    print("Tab result:", loaded_tab[0] if loaded_tab else None, "| Text rows:", len(df_txt))
+    print("Tabular rows:", len(df_tab), "| Text rows:", len(df_txt))
