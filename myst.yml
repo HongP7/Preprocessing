@@ -11,9 +11,3 @@ project:
 site:
   template: book-theme
   title: Tiền xử lý dữ liệu
-sphinx:
-  config:
-    html_theme_options:
-      repository_url: https://github.com/HongP7/Preprocessing
-      use_repository_button: true
-      use_issues_button: true
