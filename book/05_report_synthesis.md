@@ -25,7 +25,7 @@
 ## 3. Phần (b) — Dữ liệu văn bản (`fancyzhx/ag_news`)
 * **Quy mô & Đặc điểm:** $120{,}000$ bản tin huấn luyện chia đều cho $4$ nhãn chủ đề ($30{,}000$ mẫu/lớp, tỷ lệ $25\%$ mỗi lớp), không có giá trị thiếu.
 * **Khám phá dữ liệu (`03_EDA_text.ipynb`):**
-  * Độ dài ký tự trung bình khoảng $236.5$ (p95 pprox 343$, tối đa $1{,}012$) và độ dài từ trung bình khoảng $37.8$ từ (p95 pprox 53$, tối đa $177$).
+  * Độ dài ký tự trung bình khoảng $236.5$ (p95 ≈ 343) và độ dài từ trung bình khoảng $37.8$ từ (p95 ≈ 53).
   * Phân tích unigram/bigram và thống kê nhiễu thô cho thấy sự hiện diện đáng kể của ký tự đặc biệt ($99.86\%$), chữ số ($58.10\%$), khoảng trắng dư ($17.37\%$), ký tự/thẻ HTML ($4.37\%$) và URL/WWW ($1.54\%$).
 * **Tiền xử lý & Biểu diễn (`04_preprocessing_text.ipynb`):**
   * Chuẩn hóa HTML escape, hạ chữ thường, làm sạch ký tự nhiễu, lọc stop-words và stemming nhẹ trên tập chia phân tầng.
